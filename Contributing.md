@@ -3,6 +3,7 @@
 ## Commits
 - Rebase merge only--maintain a linear git history 
 - Use [Conventional Commits](https://www.conventionalcommits.org) for commit messages 
+- Avoid large, monolithic commits--prefer smaller commits that have an easy-to-understand scope/purpose
 
 ## Code
 ### Comments
