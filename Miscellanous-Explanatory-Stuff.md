@@ -13,7 +13,7 @@ TODO: class example
 This function allows writing virtual method swaps and accepts two template parameters: the destination class (whose vtable we want to hook), and your hook class (e.g.: `write_vfunc<RE::PlayerCharacter, MyHook>()`). Several variants of `write_vfunc` are provided to allow selecting a specific vtable for classes with multiple vtables and so on; see `SFSE/Utilities.h` for the definitions of the variants. The following is an example of a hook class passed to `write_vfunc`:
 
 ```cpp
-class MyHook : public Singleton<MyHook>
+class MyHook
 {
 public:
     static HookReturnType Thunk(<args...>);
