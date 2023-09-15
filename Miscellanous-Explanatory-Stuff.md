@@ -16,7 +16,7 @@ This function allows writing virtual method swaps and accepts two template param
 class MyHook
 {
 public:
-    static HookReturnType Thunk(<args...>);
+    static HookReturnType Thunk(<args...>); // reverse-engineered function signature
 
     inline static REL::Relocation<decltype(&Thunk)> func;
 
