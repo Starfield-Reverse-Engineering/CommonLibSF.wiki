@@ -39,5 +39,9 @@ This command generates a plugin declaration, `Plugin.h`, which includes the plug
 Example call:
 
 ```cmake
-add_commonlibsf_plugin(${PROJECT_NAME} AUTHOR AuthorName SOURCES ${headers} ${sources})
+add_commonlibsf_plugin(
+  ${PROJECT_NAME} 
+  AUTHOR AuthorName 
+  SOURCES ${headers} ${sources}
+)
 ```
