@@ -1,5 +1,3 @@
-# Using CommonLibSF
-
 CommonLibSF allows you to create DLL plugins for Starfield to be loaded by SFSE. Every plugin project that uses CommonLibSF must define the following two functions so that SFSE is able to load them correctly. `SFSEPluginLoad` is a macro wrapper for the function called by SFSE when loading a DLL plugin&ndash;it is the main entry point for the plugin:
 
 ```cpp
@@ -45,13 +43,13 @@ SFSEPluginVersion = []() noexcept {
 
 See [PluginAPI.h at the SFSE repo](https://github.com/ianpatt/sfse/blob/master/sfse/PluginAPI.h) for more about `SFSEPlugin_Load` and `SFSEPlugin_Version`. SFSE's API also includes an `SFSEPlugin_Preload` function for which a macro is provided in CommonLibSF. See [Interfaces.h](https://github.com/Starfield-Reverse-Engineering/CommonLibSF/blob/main/CommonLibSF/include/SFSE/Interfaces.h) for the macro definitions.
 
-## Including CommonLibSF in your project
+# Including CommonLibSF in your project
 
-### vcpkg
+## vcpkg
 
 Instructions for consuming CommonLibSF using vcpkg are provided at our [vcpkg registry repo](https://github.com/Starfield-Reverse-Engineering/Starfield-RE-vcpkg).
 
-### xrepo
+## xrepo
 
 > Thanks to Qudix for maintaining the custom [xmake repo](https://github.com/Starfield-Reverse-Engineering/commonlibsf-xrepo)!
 
@@ -70,7 +68,7 @@ target("name")
     add_packages("commonlibsf")
 ```
 
-### git submodule
+## git submodule
 
 To consume CommonLibSF as a submodule, `cd` into your project directory and run:
 
