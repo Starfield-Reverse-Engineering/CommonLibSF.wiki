@@ -11,7 +11,7 @@ SFSEPluginLoad(const SFSE::LoadInterface* sfse)
 }
 ```
 
-`SFSEPluginVersion` is a macro wrapper for a function that declares metadata about the plugin to SFSE for use during the plugin loading process. The following is an example of a `Plugin.h` header file that uses `SFSEPluginVersion`:
+`SFSEPluginVersion` is a macro wrapper for a function that declares metadata about the plugin to SFSE for use during the plugin loading process. The following is an example of a `Plugin.h` header file that defines `SFSEPluginVersion`:
 
 ```cpp
 #pragma once
