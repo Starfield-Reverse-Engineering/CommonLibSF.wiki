@@ -1,4 +1,4 @@
-CommonLibSF allows you to create DLL plugins for Starfield to be loaded by SFSE. Every plugin project that uses CommonLibSF must define the following two functions so that SFSE is able to load them correctly. `SFSEPluginLoad` is a macro wrapper for the function called by SFSE when loading a DLL plugin&ndash;it is the main entry point for the plugin:
+CommonLibSF allows you to create DLL plugins for Starfield to be loaded by SFSE. Every plugin project that uses CommonLibSF must define the following two functions so that SFSE is able to load the plugin correctly. `SFSEPluginLoad` is a macro wrapper for the function called by SFSE when loading a DLL plugin&ndash;it is the main entry point for the plugin:
 
 ```cpp
 SFSEPluginLoad(const SFSE::LoadInterface* sfse)
