@@ -11,3 +11,15 @@ CommonLibSF  headers can be imported into IDA to populate the local types. To do
 * Set `Arguments` to `-x c++ -std=c++20 -fms-compatibility -D_CRT_USE_BUILTIN_OFFSETOF`.
 
 Now go to `File->Load File->Parse C header file...`. Select the `include\RE\Starfield.h` file from inside your CommonLibSF directory. IDA will parse the files and all the types will be added to your local types.
+
+# Lumina
+Lumina allows sharing of definitions between IDA
+
+IDA < 8.1 ida.cfg
+```ini
+// Lumina related parameters
+LUMINA_HOST = "18.144.142.42";
+LUMINA_PORT = 1234
+LUMINA_TLS = NO
+//LUMINA_MIN_FUNC_SIZE = 32
+```
